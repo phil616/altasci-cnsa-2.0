@@ -1,5 +1,7 @@
 # AltasCI CNSA 2.0 PQC CA Lab Reference
 
+# 该实验已经完成，详见[AltasCI 后量子CA实验仓库](https://github.com/phil616/altasci-pqc-lab)
+
 参考配置版本 v1.0.0。 实验室周期：2026-12-18 ~ 2026-12-22;
 
 本规范面向完全后量子PKI。参考配置采用一个根 CA、三个用途独立的中间 CA，并定义 ML-DSA-87 证书与吊销列表，以及配套的纯后量子 TLS 1.3 配置。尽力满足CNSA2.0标准。
